@@ -90,7 +90,7 @@ On utilise le script officiel de Docker (`get.docker.com`). Il installe toujours
 bash install_docker.sh
 ```
 
-![image.png](image%202.png)
+![image.png](images/image%202.png)
 
 ### Explication des commandes
 
@@ -157,7 +157,7 @@ services:
       ZBX_SERVER_HOST: zabbix-server
 ```
 
-![image.png](image%203.png)
+![image.png](images/image%203.png)
 
 Mapping de ports choisi :
 
@@ -173,23 +173,23 @@ docker compose up -d
 docker compose ps
 ```
 
-![image.png](image%204.png)
+![image.png](images/image%204.png)
 
-![image.png](image%205.png)
+![image.png](images/image%205.png)
 
 ### 3.3 Test de WordPress
 
 Dans le navigateur, on va sur `http://IP_VM:8080`. On choisit la langue, puis on remplit le titre du site, l'utilisateur admin et le mot de passe `Sio%2026`.
 
-![image.png](image%206.png)
+![image.png](images/image%206.png)
 
-![image.png](image%207.png)
+![image.png](images/image%207.png)
 
 ### 3.4 Test de Zabbix
 
 On va sur `http://IP_VM:8081` et on se connecte avec le compte par défaut `Admin` / `zabbix`.
 
-![image.png](image%208.png)
+![image.png](images/image%208.png)
 
 ### Explication des commandes
 
@@ -205,7 +205,7 @@ On va sur `http://IP_VM:8081` et on se connecte avec le compte par défaut `Admi
 
 Sur GitHub, on clique sur « New repository ». On le nomme `tp-bilan-docker`, on le met en **Public** (pour que n'importe qui puisse faire un `git clone`), sans README. On clique sur « Create repository ».
 
-![image.png](image%209.png)
+![image.png](images/image%209.png)
 
 ### 4.2 Création d'un token
 
@@ -225,7 +225,7 @@ git push -u origin master
 
 Au `push`, on entre le pseudo GitHub puis le token à la place du mot de passe.
 
-![image.png](image%2010.png)
+![image.png](images/image%2010.png)
 
 ### Explication des commandes
 
@@ -275,7 +275,7 @@ git commit -m "Ajout du README"
 git push
 ```
 
-![image.png](image%2011.png)
+![image.png](images/image%2011.png)
 
 ## Conclusion
 
