@@ -49,9 +49,9 @@ apt install -y git
 
  résultat de `ip a` et du `ping`.
 
-![image.png](image.png)
+![image.png](image/image.png)
 
-![image.png](image%201.png)
+![image.png](image/image%201.png)
 
 ### Explication des commandes
 
